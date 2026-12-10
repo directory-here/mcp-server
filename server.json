@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "here.directory/directory",
+  "title": "directory.here",
+  "description": "Search directory.here, a curated directory of 920 directories, lists, catalogs and registries for people and AI agents. Read-only, no key.",
+  "version": "1.0.0",
+  "websiteUrl": "https://directory.here/agents/",
+  "remotes": [{ "type": "streamable-http", "url": "https://mcp.directory.here/mcp" }]
+}
