@@ -14,6 +14,8 @@ More about the data:
 
 The same server is registered for MCP clients in [`server.json`](server.json).
 
+It is listed in the official [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=here.directory) as `here.directory/directory`.
+
 ## Connect a client
 
 ### Generic MCP config
