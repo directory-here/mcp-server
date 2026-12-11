@@ -7,12 +7,28 @@
     "url": "https://github.com/directory-here/mcp-server",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://directory.here/agents/",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://mcp.directory.here/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://directory.here/assets/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://directory.here/assets/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
     }
   ]
 }
