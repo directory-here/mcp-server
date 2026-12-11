@@ -1,5 +1,7 @@
 # directory.here MCP server
 
+[![mcptry](https://mcptry.com/badge/here.directory/directory)](https://mcptry.com/servers/here.directory/directory)
+
 [directory.here](https://directory.here) is a directory of directories for humans and AI agents. It is a curated collection of lists, catalogs, marketplaces, and registries, so a person or an agent can find the right directory for a topic (startup lists, AI tools, job boards, APIs, and more).
 
 This repository is the source of the public MCP server that is already live. It speaks stateless JSON-RPC 2.0 over [Streamable HTTP](https://modelcontextprotocol.io). It reads the public feed at [directories.json](https://directory.here/directories.json) and caches that feed for one hour. No key or sign-in is needed.
